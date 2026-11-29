@@ -1,9 +1,9 @@
 import matplotlib.pyplot as plt 
 
-def plot_top_skill(skill_data):
+def plot_top_skills(skill_data):
     plt.figure(figsize=(12,6))
     plt.bar(skill_data["skill"], skill_data["count"])
-    plt.xticks(rotate=45, ha="right")
+    plt.xticks(rotation=45, ha="right")
     plt.title("Top Demanded Skills")
     plt.xlabel("Skills")
     plt.ylabel("Number of Job Postings")
@@ -13,7 +13,7 @@ def plot_top_skill(skill_data):
 def plot_top_job_titles(job_data):
     plt.figure(figsize=(12,6))
     plt.bar(job_data["job_title"], job_data["count"])
-    plt.xticks(rotate=45, ha="right")
+    plt.xticks(rotation=45, ha="right")
     plt.title("Top Job Titles")
     plt.xlabel("Job Titles")
     plt.ylabel("Number of Jobs")

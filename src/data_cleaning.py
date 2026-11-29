@@ -37,9 +37,11 @@ def clean_column_names(df):
 
 def convert_data_types(df):
     df_clean = df.copy()
-    s_col = ["salary_year_avg", "salary_hour_avg"]
-    for col in s_col:
-        df_clean[s_col] = pd.to_numeric(df_clean[col], errors="coerce")
+
+    salary_columns = ["salary_year_avg", "salary_hour_avg"]
+
+    for col in salary_columns:
+        df_clean[col] = pd.to_numeric(df_clean[col], errors="coerce")
 
     return df_clean
 
